@@ -62,6 +62,38 @@ Lab9Web/
 
 ## Screenshot untuk laporan
 Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, helper function, daftar pengguna, form tambah/edit, hasil CRUD, dan halaman 404.
+## Screenshot Hasil Praktikum
+
+### 1. Struktur Folder
+![Struktur Folder](screenshots/01-struktur-folder.png)
+
+### 2. Dashboard
+![Dashboard](screenshots/02-dashboard.png)
+
+### 3. Halaman Profil
+![Halaman Profil](screenshots/03-halaman-profil.png)
+
+### 4. Halaman Kontak
+![Halaman Kontak](screenshots/04-halaman-kontak.png)
+
+### 5. Function PHP
+![Function PHP](screenshots/05-function-php.png)
+
+### 6. Data Pengguna
+![Data Pengguna](screenshots/06-data-pengguna.png)
+
+### 7. Tambah Pengguna
+![Tambah Pengguna](screenshots/07-tambah-pengguna.png)
+
+### 8. Edit Pengguna
+![Edit Pengguna](screenshots/08-edit-pengguna.png)
+
+### 9. Hapus Pengguna
+![Hapus Pengguna](screenshots/09-hapus-pengguna.png)
+
+### 10. Halaman 404
+![Halaman 404](screenshot<img width="790" height="396" alt="Screenshot 2026-11-28 225004" src="https://github.com/user-attachments/assets/a9ab5283-b3af-4cd1-b77e-78a8fc67db8a" />
+s/10-halaman-404.png)
 
 ## Catatan
 Bagian CRUD pada project ini menggunakan tabel `users` contoh agar bisa langsung dicoba. Untuk tugas integrasi CRUD dari praktikum sebelumnya, sesuaikan nama tabel/kolom dan pindahkan modul CRUD lama ke struktur modular ini tanpa mengubah salinan project lama.
